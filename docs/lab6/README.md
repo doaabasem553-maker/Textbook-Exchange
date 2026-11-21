@@ -1,4 +1,4 @@
-# Lab 6: TDD, BDD & Refactoring
+﻿# Lab 6: TDD, BDD & Refactoring
 
 ## Task A1: coverage
 
@@ -67,14 +67,14 @@ POLICIES = {..., "sibling": SiblingPolicy()}
 
 ## Part D: team project scenarios
 
-Story (from the Browse & Search Books epic; replace with your own team story if different):
-**As a buyer, I want to search for textbooks by title or ISBN, so that I can quickly find the book my course needs.**
+Story (US-05, Browse & Search Books epic):
+**As a buyer, I want to search for textbooks by title or author, so that I can find a specific book.**
 
 ```gherkin
 Feature: Search for textbooks
 
   Background:
-    Given the marketplace has a listing "Clean Code" with ISBN "9780132350884"
+    Given the marketplace has a listing "Clean Code" by "Robert Martin"
 
   Scenario: Find a book by title (happy path)
     When the buyer searches for "Clean Code"
@@ -85,13 +85,13 @@ Feature: Search for textbooks
     Then the results are empty
     And the buyer sees the message "No textbooks found"
 
-  Scenario Outline: Search by different inputs (edge / outline)
+  Scenario Outline: Search by title, author or an unknown term (edge / outline)
     When the buyer searches for "<query>"
     Then the number of results is <count>
 
     Examples:
-      | query         | count |
-      | 9780132350884 | 1     |
-      | clean code    | 1     |
-      | 123           | 0     |
+      | query        | count |
+      | clean code   | 1     |
+      | Robert Martin| 1     |
+      | Basket       | 0     |
 ```
