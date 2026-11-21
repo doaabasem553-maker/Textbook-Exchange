@@ -5,7 +5,11 @@ class RegistrationError(Exception):
 class Student:
     def __init__(self, student_id):
         self.student_id = student_id
-        self.total_hours = 0
+        self.courses = {}
+
+    @property
+    def total_hours(self):
+        return sum(self.courses.values())
 
     def register(self, code, hours):
-        self.total_hours += hours
+        self.courses[code] = hours
