@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 760" role="img" aria-labelledby="title desc">
+  <title id="title">Anatomy and physiology textbook cover</title>
+  <desc id="desc">A dusty rose anatomy book cover with a line drawing of a heart.</desc>
+  <rect width="500" height="760" fill="#D9A1A0"/>
+  <path d="M0 0h42v760H0z" fill="#394C39"/>
+  <path d="M76 76h358v608H76z" fill="none" stroke="#FFF1D9" stroke-width="3" opacity=".8"/>
+  <text x="103" y="140" fill="#394C39" font-family="Arial,sans-serif" font-size="20" font-weight="700" letter-spacing="4">LIFE SCIENCES</text>
+  <text x="101" y="213" fill="#394C39" font-family="Georgia,serif" font-size="48" font-weight="700">ANATOMY</text>
+  <text x="103" y="256" fill="#394C39" font-family="Georgia,serif" font-size="40">&amp; PHYSIOLOGY</text>
+  <path d="M255 334c-27-45-96-34-96 24 0 62 96 128 96 128s96-66 96-128c0-58-69-69-96-24Z" fill="#FFF1D9" stroke="#394C39" stroke-width="5"/>
+  <path d="M255 342v129M215 378l40 29 44-48M215 431l40-24 46 31" fill="none" stroke="#394C39" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="103" y="628" fill="#394C39" font-family="Arial,sans-serif" font-size="20" font-weight="700" letter-spacing="2">STUDENT EDITION</text>
+  <text x="104" y="662" fill="#394C39" font-family="Arial,sans-serif" font-size="17">Cells • Systems • Human Health</text>
+</svg>

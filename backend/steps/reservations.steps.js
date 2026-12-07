@@ -1,0 +1,23 @@
+import assert from 'node:assert/strict';
+import { Given, When, Then } from '@cucumber/cucumber';
+import { canEditListing, canStartReservation, newReservationData, reservationExpiry, reservationIsExpired } from '../services/reservationRules.js';
+
+const fixedNow = new Date('2026-12-04T12:00:00.000Z');
+Given('a student is signed in and a book is available', function () { this.book = { _id: 'book-1', seller: 'seller-1', status: 'available' }; this.buyer = 'buyer-1'; this.reservations = []; });
+When('the student reserves the book', function () { this.allowed = canStartReservation(this.book, this.reservations, fixedNow); if (this.allowed) this.reservations.push(newReservationData(this.book, this.buyer, fixedNow)); });
+Then('the book has one pending reservation', function () { assert.equal(this.allowed, true); assert.equal(this.reservations.length, 1); assert.equal(this.reservations[0].status, 'pending'); });
+Then('the reservation expires 48 hours later', function () { assert.equal(this.reservations[0].expiresAt.getTime(), reservationExpiry(fixedNow).getTime()); });
+Given('a book already has a pending reservation', function () { this.book = { _id: 'book-1', status: 'reserved' }; this.reservations = [{ status: 'pending', expiresAt: reservationExpiry(fixedNow) }]; });
+When('another student tries to reserve the book', function () { this.allowed = canStartReservation(this.book, this.reservations, fixedNow); });
+Then('the second reservation is rejected', function () { assert.equal(this.allowed, false); });
+Given('a pending reservation is more than 48 hours old', function () { this.reservation = { status: 'pending', expiresAt: new Date(fixedNow.getTime() - 1) }; this.book = { status: 'reserved' }; });
+When('its expiry is processed', function () { this.expired = reservationIsExpired(this.reservation, fixedNow); if (this.expired) { this.reservation.status = 'expired'; this.book.status = 'available'; } });
+Then('the reservation is expired', function () { assert.equal(this.reservation.status, 'expired'); });
+Then('the book becomes available again', function () { assert.equal(this.book.status, 'available'); });
+Given('a book is {word}', function (status) { this.book = { status }; this.reservations = []; });
+When('a student tries to reserve it', function () { this.allowed = canStartReservation(this.book, this.reservations, fixedNow); });
+Then('the reservation is rejected', function () { assert.equal(this.allowed, false); });
+Given('a book is removed by its owner or a moderator', function () { this.book = { status: 'removed' }; this.reservations = []; });
+Given('a listing belongs to another student', function () { this.book = { seller: 'student-a' }; this.user = { id: 'student-b', role: 'student' }; });
+When('a student tries to edit it', function () { this.allowed = canEditListing(this.user, this.book); });
+Then('the edit is rejected', function () { assert.equal(this.allowed, false); });

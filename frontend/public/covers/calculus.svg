@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 760" role="img" aria-labelledby="title desc">
+  <title id="title">Calculus textbook cover</title>
+  <desc id="desc">A sage green calculus book cover with a cream graph illustration.</desc>
+  <rect width="500" height="760" fill="#C4CFB8"/>
+  <path d="M0 0h42v760H0z" fill="#394C39"/>
+  <path d="M76 76h356v608H76z" fill="none" stroke="#FFF1D9" stroke-width="3" opacity=".75"/>
+  <text x="102" y="139" fill="#394C39" font-family="Arial,sans-serif" font-size="22" font-weight="700" letter-spacing="5">MATHEMATICS</text>
+  <text x="100" y="220" fill="#394C39" font-family="Georgia,serif" font-size="58" font-weight="700">CALCULUS</text>
+  <text x="104" y="258" fill="#394C39" font-family="Arial,sans-serif" font-size="17" letter-spacing="2">EARLY TRANSCENDENTALS</text>
+  <path d="M113 513h282M254 319v235" stroke="#394C39" stroke-width="3" opacity=".7"/>
+  <path d="M129 488c39-136 76-136 114 0s77 136 115 0" fill="none" stroke="#D9A1A0" stroke-width="10" stroke-linecap="round"/>
+  <path d="M129 433c39 87 76 87 114 0s77-87 115 0" fill="none" stroke="#FFF1D9" stroke-width="7" stroke-linecap="round"/>
+  <text x="103" y="628" fill="#394C39" font-family="Arial,sans-serif" font-size="20" font-weight="700" letter-spacing="2">STUDENT EDITION</text>
+  <text x="104" y="662" fill="#394C39" font-family="Arial,sans-serif" font-size="17">Concepts • Models • Applications</text>
+</svg>
