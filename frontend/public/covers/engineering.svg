@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 760" role="img" aria-labelledby="title desc">
+  <title id="title">Engineering mechanics textbook cover</title>
+  <desc id="desc">A forest green engineering book cover with a dusty rose technical drawing.</desc>
+  <rect width="500" height="760" fill="#394C39"/>
+  <path d="M0 0h42v760H0z" fill="#D9A1A0"/>
+  <path d="M78 75h355v610H78z" fill="none" stroke="#FFF1D9" stroke-width="3" opacity=".65"/>
+  <text x="105" y="139" fill="#D9A1A0" font-family="Arial,sans-serif" font-size="21" font-weight="700" letter-spacing="4">ENGINEERING</text>
+  <text x="101" y="220" fill="#FFF1D9" font-family="Georgia,serif" font-size="54" font-weight="700">MECHANICS</text>
+  <text x="105" y="260" fill="#FFF1D9" font-family="Arial,sans-serif" font-size="18" letter-spacing="2">STATICS &amp; DYNAMICS</text>
+  <circle cx="263" cy="438" r="104" fill="none" stroke="#D9A1A0" stroke-width="5"/>
+  <path d="M158 438h210M263 333v210M190 365l146 146M336 365 190 511" stroke="#FFF1D9" stroke-width="3" opacity=".75"/>
+  <path d="M263 438 351 380" stroke="#D9A1A0" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="263" cy="438" r="13" fill="#D9A1A0"/>
+  <text x="104" y="628" fill="#FFF1D9" font-family="Arial,sans-serif" font-size="20" font-weight="700" letter-spacing="2">STUDENT EDITION</text>
+  <text x="105" y="662" fill="#FFF1D9" font-family="Arial,sans-serif" font-size="17">Forces • Motion • Structures</text>
+</svg>

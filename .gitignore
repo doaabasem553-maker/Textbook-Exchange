@@ -2,3 +2,10 @@
 __pycache__/
 .pytest_cache/
 .ruff_cache/
+node_modules/
+frontend/dist/
+backend/uploads/*
+!backend/uploads/.gitkeep
+.env
+.DS_Store
+coverage/
