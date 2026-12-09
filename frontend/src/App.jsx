@@ -34,7 +34,12 @@ function App() {
     const params = new URLSearchParams(window.location.search);
     if (params.get('payment') === 'order') setPage('payment');
   }, []);
-  useEffect(() => { request('/books').then((data) => setBooks(data.books || [])).catch(() => {}); }, [refreshKey]);
+  useEffect(() => {
+    request('/books').then((data) => {
+      const apiBooks = Array.isArray(data.books) ? data.books : [];
+      setBooks(apiBooks.length ? apiBooks : sampleBooks);
+    }).catch(() => {});
+  }, [refreshKey]);
   const filtered = useMemo(() => books.filter((book) => `${book.title} ${book.author} ${book.course} ${book.category}`.toLowerCase().includes(search.toLowerCase())), [books, search]);
   function go(next) {
     if (page === 'payment' && next !== 'payment') {
