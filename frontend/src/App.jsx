@@ -8,6 +8,10 @@ const sampleBooks = [
   { _id: 'sample-2', title: 'Introduction to Psychology', author: 'James W. Kalat', course: 'PSY 101', price: 340, originalPrice: 690, condition: 'Good', category: 'Psychology', cover: 'https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=700&q=85', color: 'peach' },
   { _id: 'sample-3', title: 'Calculus: Early Transcendentals', author: 'James Stewart', course: 'MATH 201', price: 450, originalPrice: 890, condition: 'Very good', category: 'Math', cover: 'https://images.unsplash.com/photo-1532012197267-da84d127e765?auto=format&fit=crop&w=700&q=85', color: 'sage' },
   { _id: 'sample-4', title: 'Medical Terminology', author: 'Barbara Janson Cohen', course: 'MED 101', price: 160, originalPrice: 310, condition: 'Like new', category: 'Medicine', cover: 'https://images.unsplash.com/photo-1543002588-bfa74002ed7e?auto=format&fit=crop&w=700&q=85', color: 'yellow' },
+  { _id: 'sample-5', title: 'Clean Code', author: 'Robert C. Martin', course: 'CS 301', price: 320, originalPrice: 650, condition: 'Like new', category: 'Computer Science', cover: 'https://images.unsplash.com/photo-1531297484001-80022131f5a1?auto=format&fit=crop&w=700&q=85', color: 'lavender' },
+  { _id: 'sample-6', title: 'Fundamentals of Physics', author: 'David Halliday', course: 'PHY 102', price: 390, originalPrice: 750, condition: 'Good', category: 'Physics', cover: 'https://images.unsplash.com/photo-1635070041078-e363dbe005cb?auto=format&fit=crop&w=700&q=85', color: 'blue' },
+  { _id: 'sample-7', title: 'The Lean Startup', author: 'Eric Ries', course: 'BUS 205', price: 250, originalPrice: 480, condition: 'Very good', category: 'Business', cover: 'https://images.unsplash.com/photo-1589829085413-56de8ae18c73?auto=format&fit=crop&w=700&q=85', color: 'peach' },
+  { _id: 'sample-8', title: 'Database System Concepts', author: 'Abraham Silberschatz', course: 'CS 305', price: 420, originalPrice: 820, condition: 'Like new', category: 'Computer Science', cover: 'https://images.unsplash.com/photo-1516979187457-637abb4f9353?auto=format&fit=crop&w=700&q=85', color: 'sage' },
 ];
 
 function readCart() {
